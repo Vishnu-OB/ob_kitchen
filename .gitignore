@@ -56,4 +56,5 @@ jspm_packages/
 
 # Demo seeder and test file
 ob_kitchen/setup_demo.py
+ob_kitchen/setup_masters.py
 ob_kitchen/tests/test_ob_kitchen.py
