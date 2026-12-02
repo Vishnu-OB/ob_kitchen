@@ -1,0 +1,27 @@
+{
+ "app": "ob_kitchen",
+ "creation": "2026-11-30 12:25:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "shopping-cart-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "truck", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Supplier", "link_to": "Supplier", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clipboard-list", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Material Request", "link_to": "Material Request", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "file-text", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Purchase Order", "link_to": "Purchase Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "package-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Purchase Receipt", "link_to": "Purchase Receipt", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clipboard-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Quality Inspection", "link_to": "Quality Inspection", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "coins", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Landed Cost Voucher", "link_to": "Landed Cost Voucher", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "receipt", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Purchase Invoice", "link_to": "Purchase Invoice", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "wallet", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Payment Entry", "link_to": "Payment Entry", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "factory", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Subcontracting Order", "link_to": "Subcontracting Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "package-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Subcontracting Receipt", "link_to": "Subcontracting Receipt", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-30 15:55:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Kitchen",
+ "name": "Kitchen Trading and Buying",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Kitchen Trading and Buying"
+}

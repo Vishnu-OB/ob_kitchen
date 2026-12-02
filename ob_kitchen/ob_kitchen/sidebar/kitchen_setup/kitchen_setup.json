@@ -1,0 +1,22 @@
+{
+ "app": "ob_kitchen",
+ "creation": "2026-11-30 12:25:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "sliders-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "OB Kitchen Settings", "link_to": "OB Kitchen Settings", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "building-complex", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Company", "link_to": "Company", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "calendar-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Fiscal Year", "link_to": "Fiscal Year", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "users", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "User", "link_to": "User", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "shield-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Role", "link_to": "Role", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-30 15:55:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Kitchen",
+ "name": "Kitchen Setup",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Kitchen Setup"
+}

@@ -1,0 +1,28 @@
+{
+ "app": "ob_kitchen",
+ "creation": "2026-11-30 12:25:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "factory-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "wrench", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Workstation", "link_to": "Workstation", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Operation", "link_to": "Operation", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Routing", "link_to": "Routing", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "list-tree", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "BOM", "link_to": "BOM", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "calendar-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Production Plan", "link_to": "Production Plan", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "factory", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Work Order", "link_to": "Work Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clipboard-list", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Job Card", "link_to": "Job Card", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "arrow-left-right", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Stock Entry", "link_to": "Stock Entry", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "list-tree", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Subcontracting BOM", "link_to": "Subcontracting BOM", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "file-text", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Subcontracting Order", "link_to": "Subcontracting Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "package-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Subcontracting Receipt", "link_to": "Subcontracting Receipt", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-30 15:55:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Kitchen",
+ "name": "Kitchen Manufacturing",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Kitchen Manufacturing"
+}

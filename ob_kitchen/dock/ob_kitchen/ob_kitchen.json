@@ -1,0 +1,63 @@
+{
+ "app": "ob_kitchen",
+ "creation": "2026-11-30 12:25:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shelf-rack-soft",
+   "link_to": "Kitchen Masters",
+   "link_type": "Sidebar",
+   "title": "Masters"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shopping-cart-soft",
+   "link_to": "Kitchen Trading and Buying",
+   "link_type": "Sidebar",
+   "title": "Trading & Buying"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "factory-soft",
+   "link_to": "Kitchen Manufacturing",
+   "link_type": "Sidebar",
+   "title": "Manufacturing"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "quality-seal-soft",
+   "link_to": "Kitchen Quality and Stock",
+   "link_type": "Sidebar",
+   "title": "Quality & Stock"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "storefront-soft",
+   "link_to": "Kitchen Sales and Accounts",
+   "link_type": "Sidebar",
+   "title": "Sales & Accounts"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "chart-column",
+   "link_to": "Kitchen Reports",
+   "link_type": "Sidebar",
+   "title": "Reports"
+  }
+ ],
+ "modified": "2026-11-30 16:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "ob_kitchen",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

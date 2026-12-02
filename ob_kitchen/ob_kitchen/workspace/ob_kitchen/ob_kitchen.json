@@ -1,0 +1,90 @@
+{
+ "charts": [
+  {
+   "chart_name": "Kitchen Stock by Warehouse Role Chart",
+   "label": "Stock Value by Warehouse Role"
+  },
+  {
+   "chart_name": "Kitchen Production Progress Chart",
+   "label": "Planned vs Completed Production"
+  },
+  {
+   "chart_name": "Kitchen Rejection Summary Chart",
+   "label": "Operation Rejections & Rework"
+  },
+  {
+   "chart_name": "Kitchen Sales and Profit Chart",
+   "label": "Trading vs Manufacturing Sales & Profit"
+  }
+ ],
+ "content": "[{\"id\":\"obk_hdr\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h4'>OB Kitchen — Kitchenware Trading &amp; Manufacturing</span>\",\"col\":12}},{\"id\":\"obk_kpi_hdr\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h6'>Live KPIs</span>\",\"col\":12}},{\"id\":\"obk_nc1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Trading Stock Value\",\"col\":4}},{\"id\":\"obk_nc2\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Finished Goods Stock Value\",\"col\":4}},{\"id\":\"obk_nc3\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Open Kitchen Work Orders\",\"col\":4}},{\"id\":\"obk_nc4\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Rejected Goods Qty\",\"col\":4}},{\"id\":\"obk_nc5\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Pending Subcontracting Orders\",\"col\":4}},{\"id\":\"obk_nc6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Kitchen Sales Revenue\",\"col\":4}},{\"id\":\"obk_sp1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"obk_ch1\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Stock Value by Warehouse Role\",\"col\":6}},{\"id\":\"obk_ch2\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Planned vs Completed Production\",\"col\":6}},{\"id\":\"obk_ch3\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Operation Rejections & Rework\",\"col\":6}},{\"id\":\"obk_ch4\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Trading vs Manufacturing Sales & Profit\",\"col\":6}},{\"id\":\"obk_h1\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h6'>Trading &amp; Purchasing</span>\",\"col\":12}},{\"id\":\"obk_s1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Order\",\"col\":3}},{\"id\":\"obk_s2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Receipt\",\"col\":3}},{\"id\":\"obk_s3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Purchase Invoice\",\"col\":3}},{\"id\":\"obk_s4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Landed Cost Voucher\",\"col\":3}},{\"id\":\"obk_h2\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h6'>Manufacturing, Quality &amp; Stock</span>\",\"col\":12}},{\"id\":\"obk_s5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Item\",\"col\":3}},{\"id\":\"obk_s6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Warehouse\",\"col\":3}},{\"id\":\"obk_s7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"BOM\",\"col\":3}},{\"id\":\"obk_s8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Work Order\",\"col\":3}},{\"id\":\"obk_s9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Job Card\",\"col\":3}},{\"id\":\"obk_s10\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Stock Entry\",\"col\":3}},{\"id\":\"obk_s11\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Quality Inspection\",\"col\":3}},{\"id\":\"obk_s12\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Subcontracting Order\",\"col\":3}},{\"id\":\"obk_h3\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h6'>Sales, Accounts &amp; Reports</span>\",\"col\":12}},{\"id\":\"obk_s13\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Order\",\"col\":3}},{\"id\":\"obk_s14\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Delivery Note\",\"col\":3}},{\"id\":\"obk_s15\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Invoice\",\"col\":3}},{\"id\":\"obk_s16\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Product Bundle\",\"col\":3}},{\"id\":\"obk_s17\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Payment Entry\",\"col\":3}},{\"id\":\"obk_s18\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kitchen Stock Summary\",\"col\":3}},{\"id\":\"obk_s19\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kitchen Production and Machine Utilisation\",\"col\":3}},{\"id\":\"obk_s20\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kitchen Quality Rejection and Subcontracting\",\"col\":3}},{\"id\":\"obk_s21\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Kitchen Sales and Profitability\",\"col\":3}},{\"id\":\"obk_s22\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"OB Kitchen Settings\",\"col\":3}}]",
+ "creation": "2026-11-30 12:25:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "factory",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "OB Kitchen",
+ "links": [],
+ "modified": "2026-11-30 12:25:00.000000",
+ "modified_by": "Administrator",
+ "module": "Ob Kitchen",
+ "name": "OB Kitchen",
+ "number_cards": [
+  {
+   "label": "Trading Stock Value",
+   "number_card_name": "Trading Stock Value"
+  },
+  {
+   "label": "Finished Goods Stock Value",
+   "number_card_name": "Finished Goods Stock Value"
+  },
+  {
+   "label": "Open Kitchen Work Orders",
+   "number_card_name": "Open Kitchen Work Orders"
+  },
+  {
+   "label": "Rejected Goods Qty",
+   "number_card_name": "Rejected Goods Qty"
+  },
+  {
+   "label": "Pending Subcontracting Orders",
+   "number_card_name": "Pending Subcontracting Orders"
+  },
+  {
+   "label": "Total Kitchen Sales Revenue",
+   "number_card_name": "Total Kitchen Sales Revenue"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "shortcuts": [
+  {"label": "Purchase Order", "link_to": "Purchase Order", "type": "DocType"},
+  {"label": "Purchase Receipt", "link_to": "Purchase Receipt", "type": "DocType"},
+  {"label": "Purchase Invoice", "link_to": "Purchase Invoice", "type": "DocType"},
+  {"label": "Landed Cost Voucher", "link_to": "Landed Cost Voucher", "type": "DocType"},
+  {"label": "Item", "link_to": "Item", "type": "DocType"},
+  {"label": "Warehouse", "link_to": "Warehouse", "type": "DocType"},
+  {"label": "BOM", "link_to": "BOM", "type": "DocType"},
+  {"label": "Work Order", "link_to": "Work Order", "type": "DocType"},
+  {"label": "Job Card", "link_to": "Job Card", "type": "DocType"},
+  {"label": "Stock Entry", "link_to": "Stock Entry", "type": "DocType"},
+  {"label": "Quality Inspection", "link_to": "Quality Inspection", "type": "DocType"},
+  {"label": "Subcontracting Order", "link_to": "Subcontracting Order", "type": "DocType"},
+  {"label": "Sales Order", "link_to": "Sales Order", "type": "DocType"},
+  {"label": "Delivery Note", "link_to": "Delivery Note", "type": "DocType"},
+  {"label": "Sales Invoice", "link_to": "Sales Invoice", "type": "DocType"},
+  {"label": "Product Bundle", "link_to": "Product Bundle", "type": "DocType"},
+  {"label": "Payment Entry", "link_to": "Payment Entry", "type": "DocType"},
+  {"label": "Kitchen Stock Summary", "link_to": "Kitchen Stock Summary", "type": "Report"},
+  {"label": "Kitchen Production and Machine Utilisation", "link_to": "Kitchen Production and Machine Utilisation", "type": "Report"},
+  {"label": "Kitchen Quality Rejection and Subcontracting", "link_to": "Kitchen Quality Rejection and Subcontracting", "type": "Report"},
+  {"label": "Kitchen Sales and Profitability", "link_to": "Kitchen Sales and Profitability", "type": "Report"},
+  {"label": "OB Kitchen Settings", "link_to": "OB Kitchen Settings", "type": "DocType"}
+ ],
+ "title": "OB Kitchen",
+ "type": "Workspace"
+}
